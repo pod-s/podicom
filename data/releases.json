@@ -99,6 +99,20 @@
                 "tag": "podicom-apk-1.0.9-myket"
               },
               "addedAt": "2026-12-15T06:51:14.108Z"
+            },
+            {
+              "version": "1.0.9-cafebazaar",
+              "channel": "stable",
+              "env": "production",
+              "notes": "نسخه cafebazaar",
+              "publisher": "جهانگیری",
+              "file": {
+                "url": "https://pod-s.github.io/podicom/releases/podicom-apk-1.0.9-cafebazaar/podicom-apk-1.0.9-cafebazaar.apk",
+                "name": "podicom_1.0.9_cafebazaar.apk",
+                "size": 41689576,
+                "tag": "podicom-apk-1.0.9-cafebazaar"
+              },
+              "addedAt": "2026-12-15T06:51:53.207Z"
             }
           ],
           "visible": true
