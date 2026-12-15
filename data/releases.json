@@ -85,6 +85,20 @@
                 "tag": "podicom-apk-1.0.9"
               },
               "addedAt": "2026-12-15T06:49:50.503Z"
+            },
+            {
+              "version": "1.0.9- myket",
+              "channel": "stable",
+              "env": "production",
+              "notes": "نسخه myket",
+              "publisher": "جهانگیری",
+              "file": {
+                "url": "https://pod-s.github.io/podicom/releases/podicom-apk-1.0.9-myket/podicom-apk-1.0.9-myket.apk",
+                "name": "podicom_1.0.9_myket.apk",
+                "size": 41689584,
+                "tag": "podicom-apk-1.0.9-myket"
+              },
+              "addedAt": "2026-12-15T06:51:14.108Z"
             }
           ],
           "visible": true
