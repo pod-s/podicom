@@ -71,6 +71,20 @@
                 "tag": "podicom-apk-1.0.8(1.903.141)"
               },
               "addedAt": "2026-11-25T12:03:22.267Z"
+            },
+            {
+              "version": "1.0.9",
+              "channel": "stable",
+              "env": "production",
+              "notes": "نسخه site",
+              "publisher": "جهانگیری",
+              "file": {
+                "url": "https://pod-s.github.io/podicom/releases/podicom-apk-1.0.9/podicom-apk-1.0.9.apk",
+                "name": "podicom_1.0.9_site.apk",
+                "size": 41689580,
+                "tag": "podicom-apk-1.0.9"
+              },
+              "addedAt": "2026-12-15T06:49:50.503Z"
             }
           ],
           "visible": true
